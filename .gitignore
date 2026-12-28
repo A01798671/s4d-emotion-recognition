@@ -1,0 +1,100 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Datasets and participant information
+data/
+datasets/
+metadata/
+metadata_json/
+csvs/
+frames/
+videos/
+clip_224x224_16f/
+*.csv
+*.tsv
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.webm
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.mpeg
+*.mpg
+*.m4v
+*.wmv
+
+# Extracted facial frames
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+
+# Model checkpoints
+checkpoints/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Experiment outputs and participant-level predictions
+results/
+outputs/
+predictions/
+logs/
+runs/
+wandb/
+*.log
+*.out
+*.err
+*.json
+*.jsonl
+history.json
+final_results.json
+loso_results.json
+dfew_5fold_results.json
+predictions_per_video.json
+
+# Reviewed anonymised visualisations and aggregate results
+!docs/
+!docs/**
+!docs/**/*.jpg
+!docs/**/*.jpeg
+!docs/**/*.png
+!docs/**/*.gif
+!docs/**/*.svg
+!docs/**/*.webp
+!docs/**/*.json
+!docs/**/*.csv
+!docs/**/*.md
+!docs/**/*.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
